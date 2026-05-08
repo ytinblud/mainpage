@@ -1,0 +1,96 @@
+* {
+    transition: all 200ms ease-in-out;
+    cursor: default;
+}
+
+html {
+    transform: scaleX(150%);
+    overflow: hidden;
+}
+
+body {
+    background: url("wp.jpg");
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 0;
+    margin: 0;
+    flex-direction: column;
+}
+
+.title {
+    font-family: "Diplomata", serif;
+    font-weight: lighter;
+    margin: 1vh;
+    font-size: 30px;
+    color: rgb(126, 0, 216);
+    transform: scaleX(60%);
+}
+
+.title-label {
+    color: rgb(175, 175, 175);
+    margin: 1vh;
+}
+
+.container-h {
+    top: 2vh;
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border: 1px solid rgba(216, 175, 255, 0.341);
+    padding: 2vh;
+    padding-inline: 7vh;
+    background: rgba(255, 255, 255, 0.057);
+    box-shadow: inset 0 0 2vh rgba(136, 25, 255, 0.633);
+    backdrop-filter: blur(0.3vh);
+}
+
+.container-b {
+    padding: 1vh;
+    flex-wrap: wrap;
+    width: 60%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.106);
+    border: 1px solid rgba(255, 255, 255, 0.455);
+    box-shadow: inset 0 0 2vh rgba(255, 255, 255, 0.5);
+    font-size: 16px;
+    font-family: serif;
+    text-align: center;
+    backdrop-filter: blur(0.3vh);
+    flex-direction: column;
+}
+
+.redbtn {
+    width: 20vh;
+    height: 5vh;
+    color: white;
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgb(143, 0, 0);
+    box-shadow: inset 0 0 2vh rgba(255, 0, 0, 0.625);
+    backdrop-filter: blur(1vh);
+    text-shadow: 0px 0px 1px white;
+}
+
+.redbtn:hover {
+    width: 25vh;
+    cursor: pointer;
+    background: rgba(255, 0, 0, 0.098);
+    text-shadow: 0px 0px 5px white;
+    border: 1px solid red;
+}
+
+.graytext {
+    color: gray;
+    text-shadow: none;
+}
+
+.redbtntext:hover {
+    cursor: pointer;
+}
